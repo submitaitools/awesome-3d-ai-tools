@@ -36,6 +36,7 @@ This list was curated by [SubmitAITools.org](https://submitaitools.org/) – you
 **Top Tools:**
 - [Runway Gen-3 Alpha (3D scenes)](https://runwayml.com/)
 - [NVIDIA Omniverse](https://developer.nvidia.com/nvidia-omniverse-platform)
+- [Seele AI](https://www.seeles.ai/3d-generator)
 - [Shap-E (OpenAI)](https://github.com/openai/shap-e)
 - [Magna AI](https://magna.ai/)
 - [Promethean AI](https://www.prometheanai.com/)
